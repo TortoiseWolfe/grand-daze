@@ -150,7 +150,7 @@ async function setupAdminUser(): Promise<boolean> {
       const { data: authData, error: authError } =
         await supabase.auth.admin.createUser({
           email: ADMIN_USER.email,
-          password: 'AdminPassword123!', // Not used - no login needed
+          password: (process.env.SEED_ADMIN_PASSWORD ?? ''), // Not used - no login needed
           email_confirm: true,
           user_metadata: { username: ADMIN_USER.username },
           // #240: pre-seed the claim for pre-hook projects (see note above).
