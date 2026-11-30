@@ -968,7 +968,7 @@ export async function handleReAuthModal(
  */
 export async function handleEncryptionSetup(
   page: Page,
-  messagingPassword = 'TestMessaging123!'
+  messagingPassword = (process.env.TEST_USER_PRIMARY_PASSWORD ?? '')
 ): Promise<boolean> {
   // Check if we're on the setup page
   const url = page.url();
