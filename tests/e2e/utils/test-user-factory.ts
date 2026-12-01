@@ -21,6 +21,7 @@ import { KeyDerivationService } from '@/lib/messaging/key-derivation';
 import { GroupKeyService } from '@/services/messaging/group-key-service';
 import { isBackendCaptchaProtected } from './captcha-guard';
 import { waitForLoadStateOrGiveUp } from './settle';
+import { TEST_PASSWORD } from '../../helpers/test-password';
 
 /**
  * Key used for PROGRAMMATIC sign-ins in test setup.
@@ -968,7 +969,7 @@ export async function handleReAuthModal(
  */
 export async function handleEncryptionSetup(
   page: Page,
-  messagingPassword = 'TestMessaging123!'
+  messagingPassword = TEST_PASSWORD
 ): Promise<boolean> {
   // Check if we're on the setup page
   const url = page.url();
