@@ -14,4 +14,4 @@ Disallow: /profile/
 Disallow: /messages/
 Disallow: /payment-demo/
 
-Sitemap: https://grand-daze.com/sitemap.xml
+Sitemap: https://tortoisewolfe.github.io/grand-daze/sitemap.xml
